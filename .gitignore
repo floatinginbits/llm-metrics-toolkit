@@ -1,3 +1,10 @@
+## Project specific
+
+# JSON data
+*.json
+
+## Python files
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
