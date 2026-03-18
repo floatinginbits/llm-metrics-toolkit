@@ -1,4 +1,5 @@
 
+
 # Conversation Cost Calculator
 
 ## Overview
@@ -92,18 +93,6 @@ Error: No messages found in the JSON structure.
 - Verify the JSON contains the expected `chat.messages` structure
 - Check if the conversation contains any messages
 - Ensure you're using the correct export format
-
-### No Costs Found
-
-```
-Note: No costs were found in assistant messages.
-```
-
-**Solution**:
-
-- Verify the backend model/provider supports cost tracking
-- Check if `usage.cost` field exists in assistant messages
-- Some local models (like Ollama) may not provide cost data
 
 ### Non-numeric Cost Warning
 
